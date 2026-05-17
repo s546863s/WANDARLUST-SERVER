@@ -6,7 +6,7 @@ dotenv.config()
 
 const uri = process.env.MONGODB_URI;
 
-
+// a dded url website
 
 const app = express()
 const PORT = process.env.PORT || 8000;
