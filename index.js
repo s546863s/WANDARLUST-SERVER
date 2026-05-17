@@ -26,6 +26,17 @@ async function run() {
   try {
     await client.connect();
 
+    // gate Mongo Data In your website started  here
+
+    app.get('/destination', async (req, res) =>{
+
+        const result  = await destinationCollection.find().toArray();
+        res.json(result);
+    })
+
+    // gate Mongo Data In your website ends  here
+
+
     // This work is data base working database create
     const db = client.db("wanderlust"); // database create
     const destinationCollection = db.collection("destination") // collection create
